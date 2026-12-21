@@ -1,4 +1,5 @@
-<h1 align="center">Hi 👋, I'm Yash chaudhari</h1>
+<h1 align="center" style="font-size: 40px;">Hi 👋, I'm Yash Chaudhari</h1>
+
 # 💫 About Me:
 🔭 I’m currently working on SIEM-based Threat Investigation and Security Projects.<br><br>👯 I’m looking to collaborate on Cybersecurity, AI/ML, and Open-Source Projects.<br><br>🤝 I’m looking for help with Advanced Threat Hunting and Incident Response.<br><br>🌱 I’m currently learning SOC Operations, Digital Forensics, and Cyber Defence.<br><br>💬 Ask me about Cybersecurity, SIEM (Elastic & Wazuh), VAPT, Python, and Machine Learning.<br><br>⚡ Fun fact: Smart India Hackathon Grand Finalist and National FinTech Hackathon 2025 Winner!
 
@@ -16,4 +17,3 @@
 ---
 [![](https://komarev.com/ghpvc/?username=YA5H-CHAUDHARI&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
